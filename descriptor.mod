@@ -91,5 +91,5 @@ tags = {
 }
 picture = "KR.jpg"
 version = "1.7.2"
-supported_version = "1.20.1.*"
+supported_version = "1.20.2.*"
 remote_file_id = "1521695605"
